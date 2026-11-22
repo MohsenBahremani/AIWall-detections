@@ -116,7 +116,7 @@ This repo **detects and explains** audit outcomes. Enforcement stays in AIWall p
 
 ## Contributing
 
-DCO sign-off on commits. Prefer sample events without real secrets.  
+See [CONTRIBUTING.md](CONTRIBUTING.md). DCO sign-off on commits. Prefer sample events without real secrets.  
 New detection checklist: [docs/detection-roadmap.md](docs/detection-roadmap.md#how-to-propose-a-new-detection).
 
 The gateway-to-alert walkthrough for `injection-detected` lives in AIWall: [Detecting prompt injection in your own AI gateway](https://github.com/MohsenBahremani/AIWall/blob/main/docs/detecting-prompt-injection.md).
