@@ -5,6 +5,7 @@
 ### Added
 
 - `CONTRIBUTING.md`, with a pointer at the core walkthrough of `injection-detected` through Wazuh 107217.
+- `dlp-detected` is part of the audit reason contract. Sample `req-dlp-001`.
 
 ## [0.2.1] - 2026-10-24
 

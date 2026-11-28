@@ -9,6 +9,7 @@
     "injection-detected",
     "jailbreak-detected",
     "category-blocked",
+    "dlp-detected",
     "cost-threshold",
     "cost-budget",
     "length-threshold",
