@@ -92,6 +92,12 @@
       "wazuh_rule_id": 107221,
       "sigma_rule": "aiwall_output_secret_blocked",
       "loki_query_ids": ["aiwall_output_secret_blocked", "aiwall_all_blocks"]
+    },
+    {
+      "request_id": "req-dlp-001",
+      "wazuh_rule_id": null,
+      "sigma_rule": null,
+      "loki_query_ids": ["aiwall_all_blocks"]
     }
   ]
 }

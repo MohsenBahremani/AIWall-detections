@@ -79,7 +79,8 @@
         "req-jailbreak-001",
         "req-extract-001",
         "req-sensitive-file-001",
-        "req-output-secret-001"
+        "req-output-secret-001",
+        "req-dlp-001"
       ]
     },
     {
